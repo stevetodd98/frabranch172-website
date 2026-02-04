@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>U.S. Marine Corps Heritage | FRA Branch 172</title>
+    <style>
+        :root { 
+            --marine-scarlet: #990000; 
+            --marine-gold: #ffd700; 
+            --white: #ffffff;
+        }
+        
+        body { 
+            font-family: 'Times New Roman', Times, serif; 
+            margin: 0; 
+            background: linear-gradient(rgba(153,0,0,0.85), rgba(80,0,0,0.95)), 
+                        url('marines-bg.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: #fff; 
+        }
+
+        header { padding: 60px 20px; text-align: center; border-bottom: 5px solid var(--marine-gold); background: rgba(0,0,0,0.5); }
+        header h1 { font-size: 3.5rem; text-transform: uppercase; letter-spacing: 4px; margin: 0; text-shadow: 3px 3px 10px #000; }
+        header p { color: var(--marine-gold); font-weight: bold; font-size: 1.2rem; margin-top: 10px; }
+
+        nav { background: rgba(0, 0, 0, 0.85); padding: 15px; text-align: center; border-bottom: 1px solid var(--marine-gold); }
+        nav a { color: var(--marine-gold); margin: 0 15px; text-decoration: none; font-weight: bold; text-transform: uppercase; }
+
+        .container { max-width: 1100px; margin: 40px auto; padding: 0 20px; }
+        
+        /* BIRTHDAY BANNER */
+        .birthday-banner {
+            background: var(--marine-gold);
+            color: #111;
+            padding: 15px;
+            text-align: center;
+            font-weight: 900;
+            font-size: 1.5rem;
+            border-radius: 8px 8px 0 0;
+            text-transform: uppercase;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .history-card { 
+            background: rgba(255, 255, 255, 0.98); 
+            color: #111;
+            padding: 40px; 
+            box-shadow: 0 20px 40px rgba(0,0,0,0.6); 
+            border-radius: 0 0 8px 8px;
+            border-left: 15px solid var(--marine-scarlet);
+        }
+
+        h2 { color: var(--marine-scarlet); border-bottom: 2px solid var(--marine-gold); padding-bottom: 10px; margin-top: 30px; }
+        h2:first-child { margin-top: 0; }
+
+        .fact-box { background: #fff5f5; border-radius: 8px; padding: 20px; margin: 20px 0; border: 1px solid #eccaca; }
+        .fact-box strong { color: var(--marine-scarlet); font-size: 1.1rem; }
+
+        /* MODERN FORCE GRID */
+        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin: 25px 0; }
+        .stat-item { background: var(--marine-scarlet); color: white; padding: 20px; border-radius: 10px; text-align: center; border-bottom: 4px solid var(--marine-gold); }
+        .stat-number { display: block; font-size: 2rem; font-weight: 900; color: var(--marine-gold); }
+
+        .quote { font-style: italic; font-size: 1.4rem; color: var(--marine-gold); text-align: center; margin: 40px 0; text-shadow: 1px 1px 3px #000; }
+
+        footer { text-align: center; padding: 40px; background: rgba(0,0,0,0.8); color: var(--marine-gold); font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>United States Marine Corps</h1>
+    <p>Semper Fidelis (Always Faithful)</p>
+</header>
+
+<nav>
+    <a href="index.html">← Back to Branch Home</a>
+    <a href="history-navy.html">U.S. Navy</a>
+    <a href="history-coastguard.html">Coast Guard</a>
+</nav>
+
+<div class="container">
+    <div class="birthday-banner">
+        🎂 Established: November 10, 1775
+    </div>
+    <div class="history-card">
+        <h2>The Tip of the Spear</h2>
+        <p>Founded at Tun Tavern in Philadelphia, the Marine Corps has served in every conflict in U.S. history. They are the nation's 9-1-1 force, capable of rapid response by sea, land, and air.</p>
+
+        <div class="fact-box">
+            <strong>⚔️ Why "Leatherneck"?</strong><br>
+            The nickname comes from the high leather collar worn from 1798 to 1872, designed to protect the neck from sword cuts and ensure a sharp military bearing.
+        </div>
+
+        <h2>Today's Marine Force</h2>
+        <p>The Marine Corps maintains a high state of readiness through **Marine Expeditionary Units (MEU)**, which are self-contained task forces deployed globally aboard Navy amphibious ships.</p>
+
+        <div class="stats-grid">
+            <div class="stat-item">
+                <span class="stat-number">172,000+</span>
+                Active Duty Marines
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">3</span>
+                Marine Expeditionary Forces
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">24</span>
+                Infantry Battalions
+            </div>
+            <div class="stat-item">
+                <span class="stat-number">~350</span>
+                MV-22B Osprey Aircraft
+            </div>
+        </div>
+
+        <div class="fact-box">
+            <strong>⚔️ MV-22 Osprey: Versatility in the Air</strong><br>
+            The MV-22 Osprey is the backbone of Marine medium-tiltrotor squadrons. By combining the vertical flight capabilities of a helicopter with the speed and range of a fixed-wing plane, the Osprey allows Marines to launch amphibious assaults from much further over the horizon, significantly increasing mission safety and surprise.
+        </div>
+
+        <div class="fact-box">
+            <strong>⚔️ "Devil Dogs"</strong><br>
+            Legend has it that during WWI at Belleau Wood, the Germans called the persistent Marines "Teufel Hunden" (Devil Dogs) due to their relentless fighting spirit.
+        </div>
+    </div>
+
+    <div class="quote">
+        "Some people spend an entire lifetime wondering if they made a difference in the world. But, the Marines don't have that problem." <br>— President Ronald Reagan
+    </div>
+</div>
+
+<footer>
+    FRA Branch 172 | Yorktown, VA | Honoring the Few, the Proud.
+</footer>
+
+</body>
+</html>
